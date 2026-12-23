@@ -8,8 +8,11 @@
   Fokus membangun aplikasi web, mobile, dan dashboard interaktif dengan sentuhan UI/UX yang rapi.
 </p>
 
-<!-- Social Badges -->
+<!-- Social & Portfolio Badges -->
 <p align="center">
+  <a href="https://web-portofolio-anessaja27.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-anessaja27-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
   <a href="https://github.com/anessaja27">
     <img src="https://img.shields.io/badge/GitHub-anessaja27-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -25,6 +28,7 @@
 - 💻 Fokus mengembangkan aplikasi *full-stack web*, *mobile app*, dan antarmuka UI/UX yang *clean*
 - 🦀 Lagi seru ngulik ekosistem **Rust** & tren *Rewrite It In Rust* untuk backend performa tinggi
 - ⚙️ Hobi *tinkering* sistem—mulai dari oprek Linux (Arch/Ubuntu), modifikasi *bootloader/custom ROM* Android, sampai optimasi *workflow* coding
+- 🌐 Cek karya & profil lengkapku di **[web-portofolio-anessaja27.vercel.app](https://web-portofolio-anessaja27.vercel.app/)**
 - 🛠️ *Daily Setup*: VS Code, AntiGravity, OpenCode, Git/GitHub
 
 ---
