@@ -21,9 +21,10 @@
 ---
 
 ### 👨‍💻 About Me
-- 🎓 Mahasiswa **D4 Manajemen Informatika**, Fakultas Vokasi, **UNESA**
-- 🏛️ Eks-pengurus Departemen PSDM **HIMAFORTIC UNESA** (Ketua Pelaksana *LKMM PRA-TD 2026* & *Raker 2026*)
-- 💻 Fokus mengembangkan aplikasi *full-stack web*, *mobile app*, **Rust** backend, dan bikin antarmuka UI/UX yang *clean*
+- 🎓 Mahasiswa **D4 Manajemen Informatika**, Fakultas Vokasi, **UNESA** (asal Kota Probolinggo)
+- 💻 Fokus mengembangkan aplikasi *full-stack web*, *mobile app*, dan antarmuka UI/UX yang *clean*
+- 🦀 Lagi seru ngulik ekosistem **Rust** & tren *Rewrite It In Rust* untuk backend performa tinggi
+- ⚙️ Hobi *tinkering* sistem—mulai dari oprek Linux (Arch/Ubuntu), modifikasi *bootloader/custom ROM* Android, sampai optimasi *workflow* coding
 - 🛠️ *Daily Setup*: VS Code, AntiGravity, OpenCode, Git/GitHub
 
 ---
