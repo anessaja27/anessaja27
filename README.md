@@ -48,8 +48,8 @@
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[dapurmanis-dashboard-rust](https://github.com/anessaja27/dapurmanis-dashboard-rust)** | Rebuild dashboard web Dapur Manis dengan backend performa tinggi dan frontend modern. | `Rust (Axum)` `MySQL` `React` `Vite` |
+| **[dapurmanis-web](https://github.com/anessaja27/dapurmanis-web)** | Aplikasi web Dapur Manis untuk manajemen produk dan pemesanan yang dibangun tanpa framework. | `HTML` `CSS` `JavaScript` `PHP` `MySQL` |
 | **[dapurmanis_oop_uas_pbo](https://github.com/anessaja27/dapurmanis_oop_uas_pbo)** | Aplikasi manajemen & pemesanan toko roti Dapur Manis berbasis Object-Oriented Programming. | `Python` `OOP` |
-| **Diet-in** | Aplikasi mobile *cross-platform* untuk kalkulator BMI dan panduan manajemen berat badan. | `Flutter` `Dart` |
 
 ---
 
