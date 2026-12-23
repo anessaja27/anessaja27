@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+Andrasena+Nugraha!+%F0%9F%91%8B;D4+Informatics+Management+@+UNESA;Web+%26+Mobile+Developer+%7C+UI%2FUX+Enthusiast;Exploring+Rust+%26+2D+Game+Dev" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+Andrasena+Nugraha!+%F0%9F%91%8B;D4+Informatics+Management+@+UNESA;Web+%26+Mobile+Developer+%7C+UI%2FUX+Enthusiast;Currently+Exploring+Rust+%26+Full-Stack+Web" alt="Typing SVG" />
 
 <p align="center">
   <b>Mahasiswa D4 Manajemen Informatika di Universitas Negeri Surabaya (UNESA)</b><br>
@@ -22,9 +22,8 @@
 
 ### 👨‍💻 About Me
 - 🎓 Mahasiswa **D4 Manajemen Informatika**, Fakultas Vokasi, **UNESA**
-- 🏛️ Pengurus Departemen PSDM di **HIMAFORTIC UNESA** (Ketua Pelaksana *LKMM PRA-TD 2026* & *Raker 2026*)
-- 💻 Senang bereksperimen dengan *full-stack web*, *mobile app*, **Rust** backend, dan bikin UI/UX yang *clean*
-- 🎮 Di waktu luang, ngoding game 2D pixel-art pakai **Godot Engine** (terinspirasi *Stardew Valley*)
+- 🏛️ Eks-pengurus Departemen PSDM **HIMAFORTIC UNESA** (Ketua Pelaksana *LKMM PRA-TD 2026* & *Raker 2026*)
+- 💻 Fokus mengembangkan aplikasi *full-stack web*, *mobile app*, **Rust** backend, dan bikin antarmuka UI/UX yang *clean*
 - 🛠️ *Daily Setup*: VS Code, AntiGravity, OpenCode, Git/GitHub
 
 ---
@@ -36,8 +35,8 @@
 #### Languages & Core
 <img src="https://skillicons.dev/icons?i=html,css,js,php,python,rust,mysql" />
 
-#### Frameworks, Engines & Tools
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,flutter,godot,git,github,vscode,linux,windows" />
+#### Frameworks & Tools
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,flutter,git,github,vscode,linux,windows" />
 
 </div>
 
@@ -49,7 +48,6 @@
 | :--- | :--- | :--- |
 | **[dapurmanis-dashboard-rust](https://github.com/anessaja27/dapurmanis-dashboard-rust)** | Rebuild dashboard web Dapur Manis dengan backend performa tinggi dan frontend modern. | `Rust (Axum)` `MySQL` `React` `Vite` |
 | **[dapurmanis_oop_uas_pbo](https://github.com/anessaja27/dapurmanis_oop_uas_pbo)** | Aplikasi manajemen & pemesanan toko roti Dapur Manis berbasis Object-Oriented Programming. | `Python` `OOP` |
-| **A Farmer's Tale** | Game simulasi pertanian 2D *pixel-art* dengan sistem tidur, siklus waktu, toko benih, dan interior scene. | `Godot Engine` `GDScript` |
 | **Diet-in** | Aplikasi mobile *cross-platform* untuk kalkulator BMI dan panduan manajemen berat badan. | `Flutter` `Dart` |
 
 ---
